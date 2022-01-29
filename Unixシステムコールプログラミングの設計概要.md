@@ -1,3 +1,5 @@
+[実装](https://github.com/katataku/unix_systemcall_programming/blob/main/main.c)
+
 # gettoken
   - 引数：
      - char *word: 読みこんだwordの保存場所
